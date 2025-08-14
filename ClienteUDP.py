@@ -2,7 +2,7 @@ import socket
 
 socketUDP = socket.socket(family=socket.AF_INET, type=socket.SOCK_DGRAM)
 
-socketUDP.sendto(str.encode("AIU zeca broxa"), ("150.162.150.130", 2006))
+socketUDP.sendto(str.encode("AIU zeca broxa"), ("127.0.0.1", 2023))
 
 resposta = socketUDP.recvfrom(1024)
 
